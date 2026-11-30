@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+backend/packaged.yaml
+__pycache__/
+*.pyc
+.aws-sam/
+.env
+.env.*
+.DS_Store
+*.log
+.claude/

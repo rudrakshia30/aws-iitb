@@ -1,0 +1,10 @@
+{
+  "name": "Sanjeevika – India's Living Heritage",
+  "short_name": "Sanjeevika",
+  "description": "AI heritage trip planner that routes travellers to local artisans, with voice-first craft listings.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFF8EE",
+  "theme_color": "#7A1F2B",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

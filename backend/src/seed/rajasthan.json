@@ -1,0 +1,2578 @@
+{
+ "version": "2026-11-30-r4",
+ "cities": [
+  {
+   "id": "jaipur",
+   "name": "Jaipur",
+   "lat": 26.9124,
+   "lng": 75.7873,
+   "tagline": "The Pink City of forts, bazaars and block printers",
+   "intro": "Founded in 1727 by Sawai Jai Singh II as a planned city, Jaipur's walled old town still runs on its bazaars, each lane known for a trade. It is the hub for Rajasthan's best-known crafts: blue pottery, Sanganeri and Bagru block printing, gem cutting and lac bangles.",
+   "best_season": "October to March",
+   "getting_there": "Jaipur airport and Jaipur Junction railway station; well connected by road to Delhi (about 5 hours).",
+   "known_for": [
+    "Amer Fort",
+    "Hawa Mahal",
+    "Blue pottery",
+    "Block printing",
+    "Pyaaz kachori"
+   ]
+  },
+  {
+   "id": "jodhpur",
+   "name": "Jodhpur",
+   "lat": 26.2389,
+   "lng": 73.0243,
+   "tagline": "The Blue City below Mehrangarh",
+   "intro": "Jodhpur was founded by Rao Jodha in 1459 and grew around the cliff-top Mehrangarh Fort. The blue-washed old city, the Clock Tower market and nearby Bishnoi villages make it a gateway to the Thar desert's crafts, from bandhej tie-dye to dhurrie weaving.",
+   "best_season": "October to March",
+   "getting_there": "Jodhpur airport and Jodhpur Junction; about 5 to 6 hours by road from Jaipur.",
+   "known_for": [
+    "Mehrangarh Fort",
+    "Blue lanes",
+    "Bandhej",
+    "Mirchi bada",
+    "Makhaniya lassi"
+   ]
+  },
+  {
+   "id": "udaipur",
+   "name": "Udaipur",
+   "lat": 24.5854,
+   "lng": 73.7125,
+   "tagline": "The City of Lakes and Mewar's painters",
+   "intro": "Udaipur was the capital of the Mewar kingdom from the 16th century. Its palaces rise from Lake Pichola, and the lanes around Jagdish Temple are full of miniature painters. Nearby are the terracotta village of Molela and the Pichhwai painters of Nathdwara.",
+   "best_season": "September to March",
+   "getting_there": "Maharana Pratap Airport (Dabok) and Udaipur City station; about 6 to 7 hours by road from Jaipur.",
+   "known_for": [
+    "City Palace",
+    "Lake Pichola",
+    "Miniature painting",
+    "Shilpgram",
+    "Mewari thali"
+   ]
+  },
+  {
+   "id": "jaisalmer",
+   "name": "Jaisalmer",
+   "lat": 26.9157,
+   "lng": 70.9083,
+   "tagline": "The Golden City in the Thar desert",
+   "intro": "Founded in 1156 by Rawal Jaisal, Jaisalmer grew rich on the caravan trade. Its yellow sandstone fort is one of the few 'living forts' in the world, with homes and shops still inside. The desert is home to Manganiyar and Langa musicians and to fine mirror-work embroidery.",
+   "best_season": "November to February",
+   "getting_there": "Jaisalmer station and a seasonal airport; about 5 hours by road from Jodhpur.",
+   "known_for": [
+    "Jaisalmer Fort",
+    "Havelis",
+    "Sam dunes",
+    "Folk music",
+    "Stone carving"
+   ]
+  },
+  {
+   "id": "bundi",
+   "name": "Bundi",
+   "lat": 25.4305,
+   "lng": 75.6499,
+   "tagline": "Stepwells, murals and quiet lanes",
+   "intro": "Bundi is a small Hadoti town known for its many stepwells (baoris), the hill fort of Taragarh and the Chitrashala murals of the Bundi school of painting. It is far less crowded than Rajasthan's big cities, and close to the Kota Doria weavers of Kaithoon.",
+   "best_season": "October to March",
+   "getting_there": "Bundi station; about 4 hours by road from Jaipur and 45 minutes from Kota.",
+   "known_for": [
+    "Raniji ki Baori",
+    "Chitrashala murals",
+    "Taragarh Fort",
+    "Bundi painting",
+    "Kota Doria"
+   ]
+  },
+  {
+   "id": "shekhawati",
+   "name": "Shekhawati",
+   "lat": 28.055,
+   "lng": 75.149,
+   "tagline": "The open-air art gallery of painted havelis",
+   "intro": "Shekhawati is a region of small towns (Mandawa, Nawalgarh, Fatehpur, Ramgarh, Mahansar, Jhunjhunu) where Marwari merchant families built havelis covered in frescoes in the 18th to early 20th centuries. The paintings show gods, legends, trains, cars and everyday life.",
+   "best_season": "October to March",
+   "getting_there": "Jhunjhunu and Nawalgarh stations; about 3 to 4 hours by road from Jaipur.",
+   "known_for": [
+    "Painted havelis",
+    "Frescoes",
+    "Mandawa",
+    "Nawalgarh",
+    "Haveli stays"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "id": "jai-amer-fort",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Amer Fort",
+   "area": "Amer",
+   "lat": 26.9855,
+   "lng": 75.8513,
+   "desc": "Hilltop fort-palace above Maota Lake, built in red sandstone and marble from the late 16th century. Highlights are the Sheesh Mahal (hall of mirrors), the painted Ganesh Pol gateway and the views over the old Amer town. It is part of the UNESCO 'Hill Forts of Rajasthan' site.",
+   "tip": "Arrive at opening time to beat the crowds and the heat; the evening light-and-sound show is in Hindi and English.",
+   "best_time": "Morning",
+   "visit_min": 150,
+   "tags": [
+    "fort",
+    "UNESCO",
+    "architecture"
+   ],
+   "photo_q": "Amer Fort"
+  },
+  {
+   "id": "jai-hawa-mahal",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Hawa Mahal",
+   "area": "Badi Chaupar, Old City",
+   "lat": 26.9239,
+   "lng": 75.8267,
+   "desc": "The 1799 pink-sandstone 'Palace of Winds' with 953 small jharokha windows, built so royal women could watch street life without being seen. The honeycomb facade is only one room deep in places.",
+   "tip": "Soft early-morning light is best for photos; the cafes opposite give the classic view.",
+   "best_time": "Early morning",
+   "visit_min": 45,
+   "tags": [
+    "palace",
+    "architecture",
+    "photography"
+   ],
+   "photo_q": "Hawa Mahal"
+  },
+  {
+   "id": "jai-city-palace",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "City Palace, Jaipur",
+   "area": "Old City",
+   "lat": 26.9258,
+   "lng": 75.8237,
+   "desc": "The royal residence at the heart of the walled city, with courtyards, the four decorated Pritam Niwas gates, and museums of royal costumes, textiles and arms. Part of the palace is still home to the former royal family.",
+   "tip": "Look for the Peacock Gate in Pritam Niwas Chowk; combine with Jantar Mantar next door.",
+   "best_time": "Morning",
+   "visit_min": 90,
+   "tags": [
+    "palace",
+    "museum",
+    "textiles"
+   ],
+   "photo_q": "City Palace, Jaipur"
+  },
+  {
+   "id": "jai-jantar-mantar",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Jantar Mantar",
+   "area": "Old City",
+   "lat": 26.9248,
+   "lng": 75.8246,
+   "desc": "Sawai Jai Singh II's early-18th-century astronomical observatory, with 19 giant masonry instruments including one of the world's largest stone sundials. A UNESCO World Heritage Site.",
+   "tip": "Hire a local guide or take the audio guide to see how the instruments actually tell time.",
+   "best_time": "Late morning (sunny)",
+   "visit_min": 60,
+   "tags": [
+    "UNESCO",
+    "science",
+    "architecture"
+   ],
+   "photo_q": "Jantar Mantar, Jaipur"
+  },
+  {
+   "id": "jai-nahargarh",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Nahargarh Fort",
+   "area": "Aravalli ridge",
+   "lat": 26.9373,
+   "lng": 75.8155,
+   "desc": "Fort on the ridge above the city, built in 1734 as a retreat and defence. The Madhavendra Bhawan has nine linked suites for the queens, and the ramparts give the best sunset view over Jaipur.",
+   "tip": "Go in the late afternoon and stay for sunset; carry water, the road is steep.",
+   "best_time": "Sunset",
+   "visit_min": 90,
+   "tags": [
+    "fort",
+    "sunset",
+    "views"
+   ],
+   "photo_q": "Nahargarh Fort"
+  },
+  {
+   "id": "jai-jal-mahal",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Jal Mahal",
+   "area": "Man Sagar Lake, Amer Road",
+   "lat": 26.9535,
+   "lng": 75.8462,
+   "desc": "An 18th-century palace that appears to float in the middle of Man Sagar Lake. Visitors cannot go inside, but the lakeside promenade is a pleasant stop on the way to Amer.",
+   "tip": "Stop for 15 minutes on the way to Amer Fort; migratory birds visit the lake in winter.",
+   "best_time": "Morning or evening",
+   "visit_min": 20,
+   "tags": [
+    "lake",
+    "photography"
+   ],
+   "photo_q": "Jal Mahal"
+  },
+  {
+   "id": "jai-albert-hall",
+   "city": "jaipur",
+   "category": "heritage",
+   "name": "Albert Hall Museum",
+   "area": "Ram Niwas Garden",
+   "lat": 26.9116,
+   "lng": 75.8195,
+   "desc": "Rajasthan's oldest museum (opened 1887) in an Indo-Saracenic building, with collections of miniature paintings, carpets, metalware, pottery and an Egyptian mummy. The building is lit up beautifully at night.",
+   "tip": "Visit the galleries in the day and come back after dark to see the lit facade.",
+   "best_time": "Afternoon",
+   "visit_min": 75,
+   "tags": [
+    "museum",
+    "art",
+    "crafts"
+   ],
+   "photo_q": "Albert Hall Museum"
+  },
+  {
+   "id": "jai-panna-meena",
+   "city": "jaipur",
+   "category": "hidden",
+   "name": "Panna Meena ka Kund",
+   "area": "Amer",
+   "lat": 26.9876,
+   "lng": 75.8566,
+   "desc": "A 16th-century stepwell near Amer Fort with criss-cross staircases on three sides. Stepwells like this stored rainwater and were cool community gathering places.",
+   "tip": "It is a short walk from Amer Fort; climbing the steps is no longer allowed, so respect the barriers.",
+   "best_time": "Morning",
+   "visit_min": 20,
+   "tags": [
+    "stepwell",
+    "architecture",
+    "photography"
+   ],
+   "photo_q": "Panna Meena ka Kund"
+  },
+  {
+   "id": "jai-galtaji",
+   "city": "jaipur",
+   "category": "hidden",
+   "name": "Galtaji Temple",
+   "area": "Khania-Balaji, east of the old city",
+   "lat": 26.9167,
+   "lng": 75.859,
+   "desc": "A complex of temples and natural spring-fed kunds (water tanks) in a gorge in the Aravalli hills, popular with pilgrims and home to many monkeys. The walk up gives a view over the city.",
+   "tip": "Keep food out of sight because of the monkeys; dress modestly as it is an active pilgrimage site.",
+   "best_time": "Late afternoon",
+   "visit_min": 75,
+   "tags": [
+    "temple",
+    "spiritual",
+    "walk"
+   ],
+   "photo_q": "Galtaji"
+  },
+  {
+   "id": "jai-chand-baori",
+   "city": "jaipur",
+   "category": "hidden",
+   "name": "Chand Baori, Abhaneri",
+   "area": "Abhaneri, Dausa (about 95 km)",
+   "lat": 27.0072,
+   "lng": 76.6067,
+   "desc": "One of India's deepest and most striking stepwells, with about 3,500 narrow steps in geometric flights on three sides, next to the ruined Harshat Mata temple. A long day trip from Jaipur.",
+   "tip": "Make an early start and combine it with lunch on the Agra road; there is little shade.",
+   "best_time": "Morning",
+   "visit_min": 60,
+   "tags": [
+    "stepwell",
+    "day trip",
+    "photography"
+   ],
+   "photo_q": "Chand Baori"
+  },
+  {
+   "id": "jai-patrika-gate",
+   "city": "jaipur",
+   "category": "hidden",
+   "name": "Patrika Gate",
+   "area": "Jawahar Circle",
+   "lat": 26.8418,
+   "lng": 75.8008,
+   "desc": "A modern gateway whose walls and arches are painted in bright Rajasthani styles, showing scenes from each region of the state. A favourite photo spot near the airport.",
+   "tip": "Go early in the morning for photos without crowds.",
+   "best_time": "Early morning",
+   "visit_min": 30,
+   "tags": [
+    "art",
+    "photography",
+    "modern"
+   ],
+   "photo_q": "Patrika Gate"
+  },
+  {
+   "id": "jai-johari-bazaar",
+   "city": "jaipur",
+   "category": "craft",
+   "name": "Johari & Bapu Bazaar",
+   "area": "Old City",
+   "lat": 26.9206,
+   "lng": 75.8262,
+   "desc": "The old city's main bazaars: Johari Bazaar for jewellery, gemstones and bandhej saris, Bapu Bazaar for block-printed textiles, mojari footwear and lac bangles.",
+   "tip": "Bargain politely, and prefer shops that name the artisan or workshop behind what they sell.",
+   "best_time": "Evening",
+   "visit_min": 90,
+   "tags": [
+    "market",
+    "shopping",
+    "textiles",
+    "jewellery"
+   ],
+   "photo_q": "Johari Bazaar Jaipur"
+  },
+  {
+   "id": "jai-anokhi-museum",
+   "city": "jaipur",
+   "category": "craft",
+   "name": "Anokhi Museum of Hand Printing",
+   "area": "Amer",
+   "lat": 26.9883,
+   "lng": 75.8553,
+   "desc": "A small museum in a restored haveli in Amer dedicated to the history and techniques of hand block printing, with live demonstrations by block carvers and printers.",
+   "tip": "Check timings and whether a printing demonstration is on; it is closed on some days.",
+   "best_time": "Morning",
+   "visit_min": 60,
+   "tags": [
+    "museum",
+    "block printing",
+    "textiles"
+   ],
+   "photo_q": "Anokhi Museum of Hand Printing"
+  },
+  {
+   "id": "jai-rawat-kachori",
+   "city": "jaipur",
+   "category": "food",
+   "name": "Pyaaz Kachori at Station Road",
+   "area": "Station Road / Sindhi Camp",
+   "lat": 26.9197,
+   "lng": 75.7905,
+   "desc": "Jaipur's signature snack: flaky, deep-fried kachori stuffed with spiced onion, served with tamarind chutney. The sweet shops around Station Road are famous for it.",
+   "tip": "Eat it hot in the morning, with a cup of masala chai.",
+   "best_time": "Breakfast",
+   "visit_min": 30,
+   "tags": [
+    "street food",
+    "snacks",
+    "breakfast"
+   ],
+   "photo_q": "Pyaaz kachori"
+  },
+  {
+   "id": "jai-lassi-mi-road",
+   "city": "jaipur",
+   "category": "food",
+   "name": "Kulhad Lassi on MI Road",
+   "area": "MI Road",
+   "lat": 26.918,
+   "lng": 75.81,
+   "desc": "Thick, sweet lassi served in a kulhad (unglazed clay cup) has been an MI Road tradition for decades. The kulhads themselves are made by local potters.",
+   "tip": "Go before noon; the best-known shops close when they sell out.",
+   "best_time": "Late morning",
+   "visit_min": 20,
+   "tags": [
+    "street food",
+    "drinks"
+   ],
+   "photo_q": "Lassi"
+  },
+  {
+   "id": "jai-thali",
+   "city": "jaipur",
+   "category": "food",
+   "name": "Traditional Rajasthani Thali",
+   "area": "Old City and MI Road",
+   "lat": 26.915,
+   "lng": 75.815,
+   "desc": "A full Rajasthani thali with dal-baati-churma, ker sangri, gatte ki sabzi, bajra roti and sweets. Many dishes come from desert cooking that used dried beans, berries and little water.",
+   "tip": "Come hungry; most thalis are unlimited refills.",
+   "best_time": "Lunch or dinner",
+   "visit_min": 60,
+   "tags": [
+    "thali",
+    "vegetarian",
+    "traditional"
+   ],
+   "photo_q": "Rajasthani cuisine"
+  },
+  {
+   "id": "jai-chokhi-dhani",
+   "city": "jaipur",
+   "category": "culture",
+   "name": "Chokhi Dhani",
+   "area": "Tonk Road (about 20 km south)",
+   "lat": 26.7684,
+   "lng": 75.8364,
+   "desc": "A recreated Rajasthani village with folk dance, puppet shows, camel rides, craft stalls and a traditional dinner served on the floor. Touristy, but a good introduction to folk performance.",
+   "tip": "Go in the evening; the folk performances start after sunset.",
+   "best_time": "Evening",
+   "visit_min": 180,
+   "tags": [
+    "folk dance",
+    "puppetry",
+    "dinner"
+   ],
+   "photo_q": "Chokhi Dhani"
+  },
+  {
+   "id": "jai-jkk",
+   "city": "jaipur",
+   "category": "culture",
+   "name": "Jawahar Kala Kendra",
+   "area": "JLN Marg",
+   "lat": 26.8906,
+   "lng": 75.8085,
+   "desc": "An arts centre designed by architect Charles Correa around the idea of the nine planets, with galleries, a theatre and regular craft fairs, folk music and dance festivals.",
+   "tip": "Check the events calendar; craft bazaars here let you buy directly from artisans.",
+   "best_time": "Afternoon or evening",
+   "visit_min": 75,
+   "tags": [
+    "art",
+    "architecture",
+    "events"
+   ],
+   "photo_q": "Jawahar Kala Kendra"
+  },
+  {
+   "id": "jod-mehrangarh",
+   "city": "jodhpur",
+   "category": "heritage",
+   "name": "Mehrangarh Fort",
+   "area": "Old City",
+   "lat": 26.298,
+   "lng": 73.0185,
+   "desc": "A massive fort rising 120 m above the city, begun by Rao Jodha in 1459. Its museum galleries hold palanquins, howdahs, arms, textiles and miniature paintings, and the ramparts look over the blue old city.",
+   "tip": "Take the audio guide (included with the ticket) and go early before the tour groups.",
+   "best_time": "Morning",
+   "visit_min": 180,
+   "tags": [
+    "fort",
+    "museum",
+    "views"
+   ],
+   "photo_q": "Mehrangarh"
+  },
+  {
+   "id": "jod-jaswant-thada",
+   "city": "jodhpur",
+   "category": "heritage",
+   "name": "Jaswant Thada",
+   "area": "Near Mehrangarh",
+   "lat": 26.3051,
+   "lng": 73.023,
+   "desc": "A white marble cenotaph built in 1899 in memory of Maharaja Jaswant Singh II. The thin marble sheets glow when the sun shines through them, and the terraces give views of the fort.",
+   "tip": "Combine it with Mehrangarh; it is a short walk or drive away.",
+   "best_time": "Late afternoon",
+   "visit_min": 45,
+   "tags": [
+    "marble",
+    "architecture",
+    "views"
+   ],
+   "photo_q": "Jaswant Thada"
+  },
+  {
+   "id": "jod-umaid-bhawan",
+   "city": "jodhpur",
+   "category": "heritage",
+   "name": "Umaid Bhawan Palace Museum",
+   "area": "Chittar Hill",
+   "lat": 26.281,
+   "lng": 73.047,
+   "desc": "One of the world's largest private residences, completed in 1943 in Art Deco style. Part of it is a museum with royal clocks, photographs and vintage cars; the rest is a royal residence and hotel.",
+   "tip": "Only the museum section is open to day visitors; see the vintage car collection outside.",
+   "best_time": "Afternoon",
+   "visit_min": 60,
+   "tags": [
+    "palace",
+    "museum",
+    "Art Deco"
+   ],
+   "photo_q": "Umaid Bhawan Palace"
+  },
+  {
+   "id": "jod-mandore",
+   "city": "jodhpur",
+   "category": "heritage",
+   "name": "Mandore Gardens",
+   "area": "Mandore (9 km north)",
+   "lat": 26.35,
+   "lng": 73.038,
+   "desc": "The old capital of the Marwar rulers before Jodhpur, with temple-like red sandstone cenotaphs (devals) of the Rathore kings set in gardens, plus a hall of carved folk heroes and deities.",
+   "tip": "Go in the late afternoon when it is cooler; watch out for the langur monkeys.",
+   "best_time": "Late afternoon",
+   "visit_min": 60,
+   "tags": [
+    "cenotaphs",
+    "gardens",
+    "history"
+   ],
+   "photo_q": "Mandore"
+  },
+  {
+   "id": "jod-clock-tower",
+   "city": "jodhpur",
+   "category": "craft",
+   "name": "Sardar Market & Clock Tower",
+   "area": "Old City",
+   "lat": 26.293,
+   "lng": 73.024,
+   "desc": "The busy old-city market around the Ghanta Ghar clock tower (built around 1910), selling spices, bandhej and leheriya textiles, silver, mojaris and street snacks.",
+   "tip": "Good for bandhej and leheriya textiles; the spice shops will explain the local masalas.",
+   "best_time": "Evening",
+   "visit_min": 90,
+   "tags": [
+    "market",
+    "spices",
+    "textiles"
+   ],
+   "photo_q": "Ghanta Ghar Jodhpur"
+  },
+  {
+   "id": "jod-toorji-jhalra",
+   "city": "jodhpur",
+   "category": "hidden",
+   "name": "Toorji ka Jhalra",
+   "area": "Old City",
+   "lat": 26.295,
+   "lng": 73.0215,
+   "desc": "An 18th-century stepwell built by a queen, carved in rose-red sandstone. It was cleaned and restored in recent years and is now a peaceful spot surrounded by cafes.",
+   "tip": "Visit in the morning for soft light on the carved steps.",
+   "best_time": "Morning",
+   "visit_min": 30,
+   "tags": [
+    "stepwell",
+    "architecture",
+    "photography"
+   ],
+   "photo_q": "Toorji Ka Jhalra"
+  },
+  {
+   "id": "jod-blue-lanes",
+   "city": "jodhpur",
+   "category": "hidden",
+   "name": "Brahmpuri Blue Lanes",
+   "area": "Navchokiya / Brahmpuri, below the fort",
+   "lat": 26.296,
+   "lng": 73.016,
+   "desc": "The old-city lanes of blue-washed houses that give Jodhpur its 'Blue City' name, best seen on foot. Explanations for the blue range from tradition to keeping homes cool.",
+   "tip": "Be respectful; these are people's homes. A local walking guide helps you find the best lanes.",
+   "best_time": "Morning",
+   "visit_min": 75,
+   "tags": [
+    "walk",
+    "photography",
+    "old city"
+   ],
+   "photo_q": "Jodhpur blue city"
+  },
+  {
+   "id": "jod-rao-jodha-park",
+   "city": "jodhpur",
+   "category": "hidden",
+   "name": "Rao Jodha Desert Rock Park",
+   "area": "Below Mehrangarh",
+   "lat": 26.303,
+   "lng": 73.015,
+   "desc": "A restored rocky wasteland next to the fort, replanted with native desert plants. Short walking trails cross volcanic rock and give fine views of the fort walls.",
+   "tip": "Go early morning or near sunset; wear good shoes.",
+   "best_time": "Early morning",
+   "visit_min": 60,
+   "tags": [
+    "nature",
+    "walk",
+    "ecology"
+   ],
+   "photo_q": "Rao Jodha Desert Rock Park"
+  },
+  {
+   "id": "jod-osian",
+   "city": "jodhpur",
+   "category": "hidden",
+   "name": "Osian Temples",
+   "area": "Osian (about 65 km north)",
+   "lat": 26.724,
+   "lng": 72.911,
+   "desc": "An ancient desert town with finely carved Hindu and Jain temples from the 8th to 12th centuries, including the Sachiya Mata and Mahavira temples, at the edge of sand dunes.",
+   "tip": "Make it a half-day trip; sunset on the dunes nearby is beautiful.",
+   "best_time": "Morning",
+   "visit_min": 120,
+   "tags": [
+    "temples",
+    "day trip",
+    "architecture"
+   ],
+   "photo_q": "Osian, Rajasthan"
+  },
+  {
+   "id": "jod-bishnoi",
+   "city": "jodhpur",
+   "category": "culture",
+   "name": "Bishnoi Village Visit",
+   "area": "Guda Bishnoi area (about 25 km)",
+   "lat": 26.19,
+   "lng": 73.11,
+   "desc": "Visit Bishnoi communities known for centuries of protecting trees and wildlife; blackbuck and chinkara are often seen near the villages. Tours usually include potters and dhurrie weavers.",
+   "tip": "Choose a tour run by local families, and ask before taking photos inside homes.",
+   "best_time": "Morning",
+   "visit_min": 180,
+   "tags": [
+    "village",
+    "wildlife",
+    "community"
+   ],
+   "photo_q": "Bishnoi"
+  },
+  {
+   "id": "jod-mirchi-bada",
+   "city": "jodhpur",
+   "category": "food",
+   "name": "Mirchi Bada & Mawa Kachori",
+   "area": "Clock Tower / Nai Sarak",
+   "lat": 26.29,
+   "lng": 73.022,
+   "desc": "Jodhpur's signature snacks: spicy mirchi bada (a large green chilli stuffed with potato and fried in gram-flour batter) and the rich, sweet mawa kachori.",
+   "tip": "Have mirchi bada hot with chai; share a mawa kachori, it is very rich.",
+   "best_time": "Evening snack",
+   "visit_min": 30,
+   "tags": [
+    "street food",
+    "snacks",
+    "sweets"
+   ],
+   "photo_q": "Mirchi bada"
+  },
+  {
+   "id": "jod-makhaniya-lassi",
+   "city": "jodhpur",
+   "category": "food",
+   "name": "Makhaniya Lassi",
+   "area": "Near Clock Tower",
+   "lat": 26.2925,
+   "lng": 73.0235,
+   "desc": "A thick, saffron-flavoured lassi topped with butter (makhan), a Jodhpur speciality served around the Clock Tower.",
+   "tip": "Try it after walking the market; it is filling enough to replace a meal.",
+   "best_time": "Afternoon",
+   "visit_min": 20,
+   "tags": [
+    "drinks",
+    "sweets"
+   ],
+   "photo_q": "Lassi"
+  },
+  {
+   "id": "jod-dal-baati",
+   "city": "jodhpur",
+   "category": "food",
+   "name": "Marwari Thali",
+   "area": "Old City",
+   "lat": 26.294,
+   "lng": 73.026,
+   "desc": "A Marwari meal of dal-baati-churma, ker sangri, kadhi, bajra roti and gatte, shaped by the desert's dried beans, berries and millet.",
+   "tip": "Ask for the local pickles and garlic chutney.",
+   "best_time": "Lunch",
+   "visit_min": 60,
+   "tags": [
+    "thali",
+    "vegetarian",
+    "traditional"
+   ],
+   "photo_q": "Dal baati churma"
+  },
+  {
+   "id": "udr-city-palace",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "City Palace, Udaipur",
+   "area": "Lake Pichola",
+   "lat": 24.5764,
+   "lng": 73.6835,
+   "desc": "A sprawling palace complex built over about 400 years by the Mewar rulers, rising above Lake Pichola. The museum has mirror-work halls, peacock mosaics, miniature paintings and royal artefacts.",
+   "tip": "Visit in the morning and see the lake views from the upper terraces.",
+   "best_time": "Morning",
+   "visit_min": 150,
+   "tags": [
+    "palace",
+    "museum",
+    "lake"
+   ],
+   "photo_q": "City Palace, Udaipur"
+  },
+  {
+   "id": "udr-pichola-boat",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "Lake Pichola Boat Ride",
+   "area": "Rameshwar Ghat / Lal Ghat",
+   "lat": 24.572,
+   "lng": 73.679,
+   "desc": "A boat ride on the 14th-century man-made lake, passing the City Palace, the ghats and the island palaces of Jag Niwas (Lake Palace) and Jag Mandir.",
+   "tip": "The sunset boat is the most popular; book at the jetty in the afternoon.",
+   "best_time": "Sunset",
+   "visit_min": 60,
+   "tags": [
+    "lake",
+    "boat",
+    "sunset"
+   ],
+   "photo_q": "Lake Pichola"
+  },
+  {
+   "id": "udr-jagdish-temple",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "Jagdish Temple",
+   "area": "Old City",
+   "lat": 24.5794,
+   "lng": 73.684,
+   "desc": "A large Indo-Aryan style Vishnu temple built in 1651, covered in carvings of dancers, elephants and musicians. It is still an active temple at the centre of the old city.",
+   "tip": "Visit during the morning or evening aarti to hear the temple music.",
+   "best_time": "Morning or evening",
+   "visit_min": 30,
+   "tags": [
+    "temple",
+    "carving",
+    "architecture"
+   ],
+   "photo_q": "Jagdish Temple, Udaipur"
+  },
+  {
+   "id": "udr-saheliyon-ki-bari",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "Saheliyon ki Bari",
+   "area": "Fateh Sagar area",
+   "lat": 24.603,
+   "lng": 73.7,
+   "desc": "An 18th-century 'garden of the maidens' with fountains, lotus pools, marble elephants and shaded lawns, built for the royal ladies.",
+   "tip": "A gentle stop in the afternoon heat; combine with Fateh Sagar Lake.",
+   "best_time": "Afternoon",
+   "visit_min": 45,
+   "tags": [
+    "garden",
+    "fountains"
+   ],
+   "photo_q": "Saheliyon-ki-Bari"
+  },
+  {
+   "id": "udr-sajjangarh",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "Sajjangarh (Monsoon Palace)",
+   "area": "Bansdara hill (about 8 km west)",
+   "lat": 24.595,
+   "lng": 73.643,
+   "desc": "A hilltop palace built in 1884 to watch the monsoon clouds, with sweeping views over Udaipur's lakes and the Aravalli hills. The surrounding wildlife sanctuary is home to deer and birds.",
+   "tip": "Go for sunset, but leave enough time; the gate closes soon after.",
+   "best_time": "Sunset",
+   "visit_min": 90,
+   "tags": [
+    "palace",
+    "sunset",
+    "views"
+   ],
+   "photo_q": "Monsoon Palace"
+  },
+  {
+   "id": "udr-kumbhalgarh",
+   "city": "udaipur",
+   "category": "heritage",
+   "name": "Kumbhalgarh Fort",
+   "area": "Rajsamand district (about 85 km north)",
+   "lat": 25.148,
+   "lng": 73.58,
+   "desc": "A 15th-century Mewar fort whose walls run for about 36 km over the Aravalli hills, often called one of the longest walls in the world. Part of the UNESCO 'Hill Forts of Rajasthan' site.",
+   "tip": "Make it a full day trip; walk a section of the wall for the views.",
+   "best_time": "Full day",
+   "visit_min": 240,
+   "tags": [
+    "fort",
+    "UNESCO",
+    "day trip"
+   ],
+   "photo_q": "Kumbhalgarh"
+  },
+  {
+   "id": "udr-ahar",
+   "city": "udaipur",
+   "category": "hidden",
+   "name": "Ahar Cenotaphs",
+   "area": "Ahar (east Udaipur)",
+   "lat": 24.587,
+   "lng": 73.724,
+   "desc": "A quiet cluster of more than 250 royal cenotaphs of the Mewar rulers, next to a small archaeological museum of the ancient Ahar culture.",
+   "tip": "Go in the late afternoon for golden light; it is rarely crowded.",
+   "best_time": "Late afternoon",
+   "visit_min": 45,
+   "tags": [
+    "cenotaphs",
+    "history",
+    "photography"
+   ],
+   "photo_q": "Ahar Cenotaphs"
+  },
+  {
+   "id": "udr-ambrai-ghat",
+   "city": "udaipur",
+   "category": "hidden",
+   "name": "Ambrai Ghat",
+   "area": "Hanuman Ghat side of Lake Pichola",
+   "lat": 24.577,
+   "lng": 73.678,
+   "desc": "A lakeside ghat across from the City Palace where locals gather in the evening; it has one of the best views of the palace lit up at night.",
+   "tip": "Arrive before sunset and stay as the palace lights come on.",
+   "best_time": "Sunset",
+   "visit_min": 45,
+   "tags": [
+    "lake",
+    "sunset",
+    "photography"
+   ],
+   "photo_q": "Ambrai Ghat"
+  },
+  {
+   "id": "udr-eklingji",
+   "city": "udaipur",
+   "category": "hidden",
+   "name": "Eklingji Temple",
+   "area": "Kailashpuri (about 22 km north)",
+   "lat": 24.747,
+   "lng": 73.723,
+   "desc": "A walled complex of more than 100 temples dedicated to Shiva as Eklingji, the patron deity of the Mewar rulers. The main shrine dates back many centuries and is still in active worship.",
+   "tip": "Photography is not allowed inside; check darshan timings, the temple closes in the afternoon.",
+   "best_time": "Morning",
+   "visit_min": 60,
+   "tags": [
+    "temple",
+    "spiritual"
+   ],
+   "photo_q": "Eklingji"
+  },
+  {
+   "id": "udr-bagore-ki-haveli",
+   "city": "udaipur",
+   "category": "culture",
+   "name": "Dharohar Folk Dance at Bagore ki Haveli",
+   "area": "Gangaur Ghat",
+   "lat": 24.579,
+   "lng": 73.682,
+   "desc": "An evening show of Rajasthani folk dance and puppetry in an 18th-century haveli on the lake, including the dramatic bhavai pot-balancing dance. The haveli is also a museum by day.",
+   "tip": "Arrive 30 minutes early for a good seat.",
+   "best_time": "Evening",
+   "visit_min": 75,
+   "tags": [
+    "folk dance",
+    "puppetry",
+    "music"
+   ],
+   "photo_q": "Bagore Ki Haveli"
+  },
+  {
+   "id": "udr-lok-kala-mandal",
+   "city": "udaipur",
+   "category": "culture",
+   "name": "Bharatiya Lok Kala Mandal",
+   "area": "Chetak Circle",
+   "lat": 24.588,
+   "lng": 73.702,
+   "desc": "A folk art museum and cultural institute with collections of puppets, masks, folk instruments and costumes, and regular puppet shows.",
+   "tip": "Catch the puppet show; it is a good introduction before buying kathputli puppets.",
+   "best_time": "Afternoon",
+   "visit_min": 60,
+   "tags": [
+    "museum",
+    "puppetry",
+    "folk art"
+   ],
+   "photo_q": "Bharatiya Lok Kala Mandal"
+  },
+  {
+   "id": "udr-shilpgram",
+   "city": "udaipur",
+   "category": "craft",
+   "name": "Shilpgram",
+   "area": "Havala village (about 3 km west of Fateh Sagar)",
+   "lat": 24.611,
+   "lng": 73.645,
+   "desc": "A rural arts and crafts village with traditional huts from Rajasthan, Gujarat, Goa and Maharashtra. Its Shilpgram Utsav crafts fair each December brings artisans from across India.",
+   "tip": "Check the dates of the December Shilpgram Utsav; buy directly from the makers.",
+   "best_time": "Afternoon",
+   "visit_min": 90,
+   "tags": [
+    "crafts",
+    "village",
+    "fair"
+   ],
+   "photo_q": "Shilpgram Udaipur"
+  },
+  {
+   "id": "udr-hathi-pol",
+   "city": "udaipur",
+   "category": "craft",
+   "name": "Hathi Pol Bazaar",
+   "area": "Old City",
+   "lat": 24.586,
+   "lng": 73.686,
+   "desc": "An old-city bazaar around the Hathi Pol gate known for miniature painting studios, silver jewellery, leather-bound journals and textiles.",
+   "tip": "Watch a miniature painter at work before buying; ask whether the work is hand-painted.",
+   "best_time": "Evening",
+   "visit_min": 60,
+   "tags": [
+    "market",
+    "miniature painting",
+    "shopping"
+   ],
+   "photo_q": "Udaipur bazaar"
+  },
+  {
+   "id": "udr-mewari-thali",
+   "city": "udaipur",
+   "category": "food",
+   "name": "Mewari Thali",
+   "area": "Bapu Bazaar / Old City",
+   "lat": 24.581,
+   "lng": 73.69,
+   "desc": "A Mewari thali with dal-baati-churma, gatte, kadhi, seasonal vegetables and sweets such as malpua, served in old-city dining halls.",
+   "tip": "Lunchtime thalis in the old city are cheaper and fresher than hotel versions.",
+   "best_time": "Lunch",
+   "visit_min": 60,
+   "tags": [
+    "thali",
+    "vegetarian",
+    "traditional"
+   ],
+   "photo_q": "Dal baati churma"
+  },
+  {
+   "id": "udr-fateh-sagar",
+   "city": "udaipur",
+   "category": "food",
+   "name": "Fateh Sagar Lakeside Snacks",
+   "area": "Fateh Sagar Lake",
+   "lat": 24.6,
+   "lng": 73.679,
+   "desc": "In the evening, the promenade around Fateh Sagar Lake fills with stalls selling bhutta (roasted corn), kulhad coffee, pakoras and kulfi, with views of the lake and hills.",
+   "tip": "Walk the Rani Road promenade at sunset with locals.",
+   "best_time": "Evening",
+   "visit_min": 45,
+   "tags": [
+    "street food",
+    "lake",
+    "evening"
+   ],
+   "photo_q": "Fateh Sagar Lake"
+  },
+  {
+   "id": "jsm-fort",
+   "city": "jaisalmer",
+   "category": "heritage",
+   "name": "Jaisalmer Fort (Sonar Qila)",
+   "area": "Trikuta hill",
+   "lat": 26.9124,
+   "lng": 70.9126,
+   "desc": "Built in 1156 by Rawal Jaisal, this yellow sandstone fort is one of the few 'living forts' in the world: thousands of people still live and run shops inside its walls. It has a palace museum and finely carved Jain temples, and is part of the UNESCO 'Hill Forts of Rajasthan' site.",
+   "tip": "Support small local businesses inside, and save water: the fort's drainage is fragile.",
+   "best_time": "Morning",
+   "visit_min": 180,
+   "tags": [
+    "fort",
+    "UNESCO",
+    "living heritage"
+   ],
+   "photo_q": "Jaisalmer Fort"
+  },
+  {
+   "id": "jsm-patwon",
+   "city": "jaisalmer",
+   "category": "heritage",
+   "name": "Patwon ki Haveli",
+   "area": "Old City",
+   "lat": 26.918,
+   "lng": 70.914,
+   "desc": "A cluster of five havelis built in the 19th century by a wealthy merchant family, with intricately carved sandstone facades, balconies and jharokhas. One haveli is a museum of merchant life.",
+   "tip": "Notice the jharokha carving details up close, and look at the painted ceilings inside.",
+   "best_time": "Morning",
+   "visit_min": 60,
+   "tags": [
+    "haveli",
+    "carving",
+    "museum"
+   ],
+   "photo_q": "Patwon Ki Haveli"
+  },
+  {
+   "id": "jsm-salim-singh",
+   "city": "jaisalmer",
+   "category": "heritage",
+   "name": "Salim Singh ki Haveli",
+   "area": "Old City",
+   "lat": 26.916,
+   "lng": 70.91,
+   "desc": "An early-18th-century haveli of a prime minister of Jaisalmer, known for its peacock-shaped brackets and a top floor that flares outward like a ship's deck.",
+   "tip": "Combine with Patwon ki Haveli and Nathmal ki Haveli on a morning walk.",
+   "best_time": "Morning",
+   "visit_min": 40,
+   "tags": [
+    "haveli",
+    "architecture"
+   ],
+   "photo_q": "Salim Singh ki Haveli"
+  },
+  {
+   "id": "jsm-nathmal",
+   "city": "jaisalmer",
+   "category": "heritage",
+   "name": "Nathmal ki Haveli",
+   "area": "Old City",
+   "lat": 26.917,
+   "lng": 70.911,
+   "desc": "A late-19th-century haveli carved by two brothers, each working on one half, so the two sides are similar but not identical. Look for the carved elephants and the modern touches such as a bicycle and a steam engine.",
+   "tip": "Spot the small differences between the two halves of the facade.",
+   "best_time": "Morning",
+   "visit_min": 30,
+   "tags": [
+    "haveli",
+    "carving"
+   ],
+   "photo_q": "Nathmal Ki Haveli"
+  },
+  {
+   "id": "jsm-gadisar",
+   "city": "jaisalmer",
+   "category": "heritage",
+   "name": "Gadisar Lake",
+   "area": "South-east of the fort",
+   "lat": 26.907,
+   "lng": 70.922,
+   "desc": "A 14th-century rainwater reservoir that once supplied the whole city, ringed by small temples, ghats and chhatris, with a carved gateway (Tilon ki Pol).",
+   "tip": "Come at sunrise, when the temples reflect in the water.",
+   "best_time": "Sunrise",
+   "visit_min": 45,
+   "tags": [
+    "lake",
+    "sunrise",
+    "water heritage"
+   ],
+   "photo_q": "Gadisar Lake"
+  },
+  {
+   "id": "jsm-bada-bagh",
+   "city": "jaisalmer",
+   "category": "hidden",
+   "name": "Bada Bagh",
+   "area": "About 6 km north",
+   "lat": 26.96,
+   "lng": 70.895,
+   "desc": "A hillside of royal chhatris (cenotaphs) of Jaisalmer's rulers, with wind turbines on the ridge behind. Especially atmospheric at sunset.",
+   "tip": "Go at sunset for golden light on the domes.",
+   "best_time": "Sunset",
+   "visit_min": 45,
+   "tags": [
+    "cenotaphs",
+    "sunset",
+    "photography"
+   ],
+   "photo_q": "Bada Bagh"
+  },
+  {
+   "id": "jsm-kuldhara",
+   "city": "jaisalmer",
+   "category": "hidden",
+   "name": "Kuldhara Abandoned Village",
+   "area": "About 18 km west",
+   "lat": 26.82,
+   "lng": 70.79,
+   "desc": "The ruins of a village of Paliwal Brahmins, abandoned in the 19th century. Rows of roofless houses and a temple show how a desert village was laid out.",
+   "tip": "Visit on the way to Sam dunes; ignore the 'haunted' stories and look at the town planning.",
+   "best_time": "Afternoon",
+   "visit_min": 45,
+   "tags": [
+    "ruins",
+    "history",
+    "village"
+   ],
+   "photo_q": "Kuldhara"
+  },
+  {
+   "id": "jsm-lodurva",
+   "city": "jaisalmer",
+   "category": "hidden",
+   "name": "Lodurva Jain Temples",
+   "area": "About 15 km north-west",
+   "lat": 26.99,
+   "lng": 70.8,
+   "desc": "The old capital before Jaisalmer, now known for its rebuilt Jain temples with fine yellow sandstone carving and a delicate toran archway.",
+   "tip": "Cover your shoulders and legs; leather items are not allowed inside.",
+   "best_time": "Morning",
+   "visit_min": 45,
+   "tags": [
+    "temple",
+    "carving"
+   ],
+   "photo_q": "Lodurva"
+  },
+  {
+   "id": "jsm-khuri",
+   "city": "jaisalmer",
+   "category": "hidden",
+   "name": "Khuri Sand Dunes",
+   "area": "About 45 km south-west",
+   "lat": 26.608,
+   "lng": 70.665,
+   "desc": "Quieter dunes than Sam, near a village of mud houses decorated with painted patterns. Good for an overnight desert camp with stargazing.",
+   "tip": "Pick a small, locally owned camp and ask about music by local musicians.",
+   "best_time": "Sunset and night",
+   "visit_min": 240,
+   "tags": [
+    "desert",
+    "dunes",
+    "stargazing"
+   ],
+   "photo_q": "Khuri, Rajasthan"
+  },
+  {
+   "id": "jsm-sam-dunes",
+   "city": "jaisalmer",
+   "category": "culture",
+   "name": "Sam Sand Dunes at Sunset",
+   "area": "About 42 km west",
+   "lat": 26.832,
+   "lng": 70.505,
+   "desc": "The best-known dunes of the Thar, with sunset camel rides and evening programmes of folk music and dance by local Manganiyar, Langa and Kalbeliya performers.",
+   "tip": "Choose operators who employ local musicians, and treat camels well.",
+   "best_time": "Sunset",
+   "visit_min": 180,
+   "tags": [
+    "desert",
+    "folk music",
+    "sunset"
+   ],
+   "photo_q": "Sam Sand Dunes"
+  },
+  {
+   "id": "jsm-desert-culture",
+   "city": "jaisalmer",
+   "category": "culture",
+   "name": "Desert Culture Centre & Museum",
+   "area": "Gadisar Lake",
+   "lat": 26.906,
+   "lng": 70.921,
+   "desc": "A small museum of desert life (instruments, textiles, fossils, coins) with an evening puppet show on Rajasthani folk tales.",
+   "tip": "Go for the evening puppet show after watching sunset at Gadisar.",
+   "best_time": "Evening",
+   "visit_min": 60,
+   "tags": [
+    "museum",
+    "puppetry",
+    "folk culture"
+   ],
+   "photo_q": "Jaisalmer"
+  },
+  {
+   "id": "jsm-ghotua",
+   "city": "jaisalmer",
+   "category": "food",
+   "name": "Ghotua Laddoo & Desert Sweets",
+   "area": "Bhatia Market",
+   "lat": 26.915,
+   "lng": 70.915,
+   "desc": "Jaisalmer's speciality sweet is the ghotua laddoo, made from gram flour and sugar, along with panchdhari laddoo and other ghee sweets sold in the old market.",
+   "tip": "Buy a small box to carry; they keep for a few days.",
+   "best_time": "Afternoon",
+   "visit_min": 20,
+   "tags": [
+    "sweets",
+    "local speciality"
+   ],
+   "photo_q": "Laddu"
+  },
+  {
+   "id": "jsm-ker-sangri",
+   "city": "jaisalmer",
+   "category": "food",
+   "name": "Ker Sangri & Bajra Roti",
+   "area": "Old City",
+   "lat": 26.914,
+   "lng": 70.91,
+   "desc": "The classic desert dish of dried ker berries and sangri beans cooked with spices, eaten with bajra (pearl millet) roti and garlic chutney.",
+   "tip": "Ask for it in a home-style dhaba rather than a hotel buffet.",
+   "best_time": "Lunch or dinner",
+   "visit_min": 45,
+   "tags": [
+    "desert cuisine",
+    "vegetarian"
+   ],
+   "photo_q": "Ker sangri"
+  },
+  {
+   "id": "bdi-taragarh",
+   "city": "bundi",
+   "category": "heritage",
+   "name": "Taragarh Fort",
+   "area": "Hill above the town",
+   "lat": 25.448,
+   "lng": 75.644,
+   "desc": "A 14th-century hill fort with huge water reservoirs and a great bastion, now partly overgrown, giving wide views over Bundi's blue houses and lakes.",
+   "tip": "Wear sturdy shoes, carry water and a stick for the monkeys; the climb is steep.",
+   "best_time": "Morning",
+   "visit_min": 90,
+   "tags": [
+    "fort",
+    "views",
+    "hike"
+   ],
+   "photo_q": "Taragarh Fort Bundi"
+  },
+  {
+   "id": "bdi-garh-palace",
+   "city": "bundi",
+   "category": "heritage",
+   "name": "Garh Palace & Chitrashala",
+   "area": "Below Taragarh",
+   "lat": 25.444,
+   "lng": 75.643,
+   "desc": "The old palace of the Hada Chauhan rulers with elephant gateways, and the Chitrashala, a gallery of 18th-century murals in turquoise and green showing Krishna legends, courtly life and hunts.",
+   "tip": "Spend time in the Chitrashala; the murals are some of the best in Rajasthan.",
+   "best_time": "Morning",
+   "visit_min": 90,
+   "tags": [
+    "palace",
+    "murals",
+    "art"
+   ],
+   "photo_q": "Bundi Palace"
+  },
+  {
+   "id": "bdi-raniji-baori",
+   "city": "bundi",
+   "category": "hidden",
+   "name": "Raniji ki Baori",
+   "area": "Town centre",
+   "lat": 25.44,
+   "lng": 75.639,
+   "desc": "An ornately carved stepwell built in 1699 by a queen, about 46 m deep, with carved pillars and arches. Bundi once had dozens of stepwells.",
+   "tip": "Go early for the best light and fewer people.",
+   "best_time": "Morning",
+   "visit_min": 30,
+   "tags": [
+    "stepwell",
+    "carving",
+    "photography"
+   ],
+   "photo_q": "Raniji ki Baori"
+  },
+  {
+   "id": "bdi-dabhai-kund",
+   "city": "bundi",
+   "category": "hidden",
+   "name": "Dabhai Kund",
+   "area": "Near the bus stand",
+   "lat": 25.434,
+   "lng": 75.642,
+   "desc": "A large stepped water tank with geometric flights of steps on all sides, one of Bundi's most photogenic water structures.",
+   "tip": "Combine with Raniji ki Baori on a morning 'stepwell walk'.",
+   "best_time": "Morning",
+   "visit_min": 20,
+   "tags": [
+    "stepwell",
+    "photography"
+   ],
+   "photo_q": "Dhabhai Kund"
+  },
+  {
+   "id": "bdi-sukh-mahal",
+   "city": "bundi",
+   "category": "heritage",
+   "name": "Sukh Mahal",
+   "area": "Jait Sagar Lake",
+   "lat": 25.448,
+   "lng": 75.633,
+   "desc": "A small summer palace on Jait Sagar Lake, where Rudyard Kipling is said to have stayed, with a garden of cenotaphs nearby.",
+   "tip": "Walk along Jait Sagar in the evening; lotus flowers bloom after the monsoon.",
+   "best_time": "Late afternoon",
+   "visit_min": 45,
+   "tags": [
+    "palace",
+    "lake"
+   ],
+   "photo_q": "Sukh Mahal Bundi"
+  },
+  {
+   "id": "bdi-84-pillars",
+   "city": "bundi",
+   "category": "heritage",
+   "name": "Chaurasi Khambon ki Chhatri",
+   "area": "Kota road",
+   "lat": 25.424,
+   "lng": 75.652,
+   "desc": "A cenotaph built in 1683 resting on 84 carved pillars, with a Shiva lingam inside and animal carvings on the platform.",
+   "tip": "Try counting the pillars; the carvings on the base are worth a close look.",
+   "best_time": "Afternoon",
+   "visit_min": 30,
+   "tags": [
+    "cenotaph",
+    "carving"
+   ],
+   "photo_q": "84 pillared cenotaph Bundi"
+  },
+  {
+   "id": "bdi-nawal-sagar",
+   "city": "bundi",
+   "category": "hidden",
+   "name": "Nawal Sagar Lake",
+   "area": "Old town",
+   "lat": 25.443,
+   "lng": 75.645,
+   "desc": "A square artificial lake in the old town with a half-submerged temple of Varuna in the middle, reflecting the palace above.",
+   "tip": "The view from the palace side at sunset is the classic Bundi photo.",
+   "best_time": "Sunset",
+   "visit_min": 30,
+   "tags": [
+    "lake",
+    "sunset"
+   ],
+   "photo_q": "Nawal Sagar Bundi"
+  },
+  {
+   "id": "bdi-bazaar-breakfast",
+   "city": "bundi",
+   "category": "food",
+   "name": "Kachori & Poha Breakfast",
+   "area": "Sadar Bazaar",
+   "lat": 25.438,
+   "lng": 75.642,
+   "desc": "Hadoti-style breakfast in the bazaar: hot kachori, poha with sev, jalebi and chai, eaten standing at busy stalls.",
+   "tip": "Follow the locals to the busiest stall around 8 am.",
+   "best_time": "Breakfast",
+   "visit_min": 30,
+   "tags": [
+    "street food",
+    "breakfast"
+   ],
+   "photo_q": "Poha"
+  },
+  {
+   "id": "bdi-utsav",
+   "city": "bundi",
+   "category": "culture",
+   "name": "Bundi Utsav & Kajli Teej",
+   "area": "Across the town",
+   "lat": 25.441,
+   "lng": 75.646,
+   "desc": "Bundi celebrates Kajli Teej in the monsoon and the Bundi Utsav (usually in November), with processions, folk dance, music and craft fairs.",
+   "tip": "Check the dates with Rajasthan Tourism before planning; these are local festivals, not shows.",
+   "best_time": "Festival days",
+   "visit_min": 120,
+   "tags": [
+    "festival",
+    "folk dance"
+   ],
+   "photo_q": "Teej festival"
+  },
+  {
+   "id": "shk-mandawa",
+   "city": "shekhawati",
+   "category": "heritage",
+   "name": "Mandawa Painted Havelis",
+   "area": "Mandawa",
+   "lat": 28.055,
+   "lng": 75.15,
+   "desc": "A small town of merchant havelis covered in frescoes, from Krishna legends to steam trains and early aeroplanes, with an 18th-century castle at its centre. Many havelis can be visited for a small fee.",
+   "tip": "Walk the lanes with a local guide to find the best frescoes and understand the stories.",
+   "best_time": "Morning",
+   "visit_min": 150,
+   "tags": [
+    "haveli",
+    "frescoes",
+    "walk"
+   ],
+   "photo_q": "Mandawa"
+  },
+  {
+   "id": "shk-poddar-haveli",
+   "city": "shekhawati",
+   "category": "heritage",
+   "name": "Dr. Ramnath A. Podar Haveli Museum",
+   "area": "Nawalgarh",
+   "lat": 27.85,
+   "lng": 75.27,
+   "desc": "A restored 1902 haveli with hundreds of frescoes and galleries on Rajasthani costumes, musical instruments and wedding traditions; a good place to understand Shekhawati art.",
+   "tip": "Start your Shekhawati visit here; the restored frescoes show the original colours.",
+   "best_time": "Morning",
+   "visit_min": 75,
+   "tags": [
+    "museum",
+    "frescoes",
+    "haveli"
+   ],
+   "photo_q": "Podar Haveli Nawalgarh"
+  },
+  {
+   "id": "shk-morarka",
+   "city": "shekhawati",
+   "category": "heritage",
+   "name": "Morarka Haveli Museum",
+   "area": "Nawalgarh",
+   "lat": 27.852,
+   "lng": 75.273,
+   "desc": "A haveli with well-preserved frescoes on its inner courtyards, including scenes from the Ramayana and portraits of the merchant family.",
+   "tip": "Look up: some of the best paintings are on the ceilings and upper walls.",
+   "best_time": "Morning",
+   "visit_min": 45,
+   "tags": [
+    "haveli",
+    "frescoes"
+   ],
+   "photo_q": "Morarka Haveli"
+  },
+  {
+   "id": "shk-le-prince",
+   "city": "shekhawati",
+   "category": "hidden",
+   "name": "Le Prince Haveli",
+   "area": "Fatehpur",
+   "lat": 27.993,
+   "lng": 74.955,
+   "desc": "An 1802 haveli in Fatehpur restored by French artist Nadine Le Prince, now an arts centre and gallery that supports fresco restoration.",
+   "tip": "Ask about the restoration work and any artist residencies on during your visit.",
+   "best_time": "Afternoon",
+   "visit_min": 45,
+   "tags": [
+    "haveli",
+    "art",
+    "restoration"
+   ],
+   "photo_q": "Fatehpur, Rajasthan"
+  },
+  {
+   "id": "shk-ramgarh",
+   "city": "shekhawati",
+   "category": "hidden",
+   "name": "Ramgarh Painted Chhatris",
+   "area": "Ramgarh Shekhawati",
+   "lat": 28.18,
+   "lng": 75.01,
+   "desc": "Ramgarh, founded by the Poddar merchant family, has some of Shekhawati's finest painted chhatris (cenotaphs) and temples, with dense, colourful ceiling paintings.",
+   "tip": "Combine with Mandawa; ask a caretaker to unlock the chhatris.",
+   "best_time": "Morning",
+   "visit_min": 60,
+   "tags": [
+    "cenotaphs",
+    "frescoes"
+   ],
+   "photo_q": "Ramgarh Shekhawati"
+  },
+  {
+   "id": "shk-mahansar",
+   "city": "shekhawati",
+   "category": "hidden",
+   "name": "Sone Chandi ki Haveli, Mahansar",
+   "area": "Mahansar",
+   "lat": 28.22,
+   "lng": 75.13,
+   "desc": "A haveli whose two painted rooms glitter with gold leaf, showing scenes of Krishna and Rama. Mahansar is a quiet village with a fort and painted chhatris.",
+   "tip": "The rooms are small; go early and ask the family before taking photos.",
+   "best_time": "Morning",
+   "visit_min": 45,
+   "tags": [
+    "haveli",
+    "gold leaf",
+    "frescoes"
+   ],
+   "photo_q": "Mahansar"
+  },
+  {
+   "id": "shk-khetri-mahal",
+   "city": "shekhawati",
+   "category": "heritage",
+   "name": "Khetri Mahal",
+   "area": "Jhunjhunu",
+   "lat": 28.129,
+   "lng": 75.4,
+   "desc": "A late-18th-century 'palace of winds' in Jhunjhunu, built with open arches and ramps instead of stairs so air flows through, with views over the town.",
+   "tip": "Climb to the top for the view, then explore Jhunjhunu's havelis and stepwells.",
+   "best_time": "Morning",
+   "visit_min": 45,
+   "tags": [
+    "palace",
+    "architecture"
+   ],
+   "photo_q": "Khetri Mahal"
+  },
+  {
+   "id": "shk-dundlod",
+   "city": "shekhawati",
+   "category": "heritage",
+   "name": "Dundlod Fort",
+   "area": "Dundlod",
+   "lat": 27.88,
+   "lng": 75.23,
+   "desc": "An 18th-century fort-palace with a fresco-covered Diwan-e-Khas and a family collection, now partly a heritage hotel.",
+   "tip": "Combine with Nawalgarh, about 7 km away.",
+   "best_time": "Afternoon",
+   "visit_min": 60,
+   "tags": [
+    "fort",
+    "frescoes"
+   ],
+   "photo_q": "Dundlod"
+  },
+  {
+   "id": "shk-haveli-food",
+   "city": "shekhawati",
+   "category": "food",
+   "name": "Haveli Kitchen Meal",
+   "area": "Mandawa / Nawalgarh",
+   "lat": 28.053,
+   "lng": 75.148,
+   "desc": "Home-style Shekhawati food in haveli guesthouses: bajra roti with white butter, ker sangri, kadhi and churma, often cooked by local families.",
+   "tip": "Stay a night in a family-run haveli guesthouse to try this properly.",
+   "best_time": "Dinner",
+   "visit_min": 60,
+   "tags": [
+    "home food",
+    "vegetarian"
+   ],
+   "photo_q": "Rajasthani cuisine"
+  },
+  {
+   "id": "shk-fresco-walk",
+   "city": "shekhawati",
+   "category": "culture",
+   "name": "Fresco Trail Walk",
+   "area": "Nawalgarh old town",
+   "lat": 27.851,
+   "lng": 75.272,
+   "desc": "A guided walk through Nawalgarh's lanes looking at the stories painted on haveli walls: gods, Marwari merchants, British officers, trains and cars.",
+   "tip": "Hire a guide from the local guide association; tips go directly to them.",
+   "best_time": "Morning",
+   "visit_min": 120,
+   "tags": [
+    "walk",
+    "frescoes",
+    "storytelling"
+   ],
+   "photo_q": "Nawalgarh"
+  }
+ ],
+ "crafts": [
+  {
+   "id": "c-jai-blue-pottery",
+   "city": "jaipur",
+   "craft": "Jaipur Blue Pottery",
+   "area": "Workshops along Amer Road and the old city",
+   "lat": 26.944,
+   "lng": 75.84,
+   "gi": true,
+   "desc": "Quartz-based, low-fired pottery with cobalt-blue floral and Persian-influenced motifs. Unusually, no clay is used.",
+   "story": "Blue pottery came to Jaipur through Persian and Mughal influence and was revived in the 20th century by artists such as Kripal Singh Shekhawat. The body is made from quartz powder, powdered glass, Multani mitti, borax and gum, which makes it fragile and hard to shape. Each piece is hand-painted with cobalt oxide and copper oxide colours and fired once at a low temperature.",
+   "process": [
+    "Mix quartz powder, glass, Multani mitti, borax and gum into dough",
+    "Shape in moulds and dry in the sun",
+    "Hand-paint motifs with cobalt and copper oxides",
+    "Glaze and fire once at low temperature"
+   ],
+   "materials": [
+    "Quartz powder",
+    "Powdered glass",
+    "Multani mitti",
+    "Cobalt oxide"
+   ],
+   "what_you_can_do": [
+    "Watch potters shape and paint pieces",
+    "Try painting a tile in a short workshop",
+    "Buy directly from the workshop"
+   ],
+   "where": "Small workshops on Amer Road and in the old city; craft fairs at Jawahar Kala Kendra.",
+   "tip": "Real blue pottery is light and slightly uneven; machine-made copies are heavier ceramic.",
+   "photo_q": "Jaipur blue pottery",
+   "tags": [
+    "pottery",
+    "GI",
+    "painting"
+   ]
+  },
+  {
+   "id": "c-jai-sanganeri",
+   "city": "jaipur",
+   "craft": "Sanganeri Block Printing",
+   "area": "Sanganer",
+   "lat": 26.8167,
+   "lng": 75.7833,
+   "gi": true,
+   "desc": "Delicate floral block prints on a white or light background, made with hand-carved wooden blocks.",
+   "story": "Printers in Sanganer, many from the Chhipa community, have printed cotton by hand for generations. Fine floral and paisley motifs are carved into wooden blocks, and each colour is printed with a separate block, aligned by eye. The town's water and sun-drying traditions helped the craft grow, and Sanganer is also known for handmade paper.",
+   "process": [
+    "Carve the design into teak or sheesham blocks",
+    "Prepare and wash the cotton fabric",
+    "Print each colour by hand with a separate block",
+    "Dry in the sun, then wash and fix the colours"
+   ],
+   "materials": [
+    "Cotton fabric",
+    "Wooden blocks",
+    "Natural and synthetic dyes"
+   ],
+   "what_you_can_do": [
+    "Watch printers at work",
+    "Print your own scarf or bag",
+    "Visit a block-carving workshop"
+   ],
+   "where": "Printing units across Sanganer town, about 15 km south of the old city.",
+   "tip": "Look for small misalignments and slight colour variations: signs of real hand printing.",
+   "photo_q": "Sanganeri print",
+   "tags": [
+    "textiles",
+    "block printing",
+    "GI"
+   ]
+  },
+  {
+   "id": "c-jai-bagru",
+   "city": "jaipur",
+   "craft": "Bagru Dabu Printing",
+   "area": "Bagru (about 30 km west)",
+   "lat": 26.8139,
+   "lng": 75.5428,
+   "gi": true,
+   "desc": "Mud-resist block printing with natural dyes, a slow, hands-on process from the village of Bagru.",
+   "story": "Bagru's Chhipa printers use dabu, a resist paste of clay, lime, gum and wheat husk, printed onto cloth so that those areas resist the dye. The cloth is then dyed in indigo or other natural colours such as pomegranate and alizarin, and dried in the sun. The earthy colours and bold motifs make it different from Sanganeri prints.",
+   "process": [
+    "Print the dabu mud-resist paste with wooden blocks",
+    "Sprinkle sawdust and let it dry",
+    "Dye in indigo or natural dyes",
+    "Wash off the mud and dry in the sun"
+   ],
+   "materials": [
+    "Cotton",
+    "Dabu (clay, lime, gum)",
+    "Indigo",
+    "Natural dyes"
+   ],
+   "what_you_can_do": [
+    "Watch the dabu printing and indigo vats",
+    "Try printing with a block",
+    "Buy fabric directly from the printing family"
+   ],
+   "where": "Family printing units in Bagru village.",
+   "tip": "Ask permission before photographing artisans at work, and wear clothes you don't mind getting dye on.",
+   "photo_q": "Bagru Rajasthan block printing",
+   "tags": [
+    "textiles",
+    "natural dyes",
+    "GI"
+   ]
+  },
+  {
+   "id": "c-jai-handmade-paper",
+   "city": "jaipur",
+   "craft": "Sanganeri Handmade Paper",
+   "area": "Sanganer",
+   "lat": 26.82,
+   "lng": 75.79,
+   "gi": false,
+   "desc": "Paper made by hand from cotton rags, often with flower petals or textures pressed in.",
+   "story": "Sanganer's papermakers, traditionally from the Kagzi community, turn cotton waste and rags into pulp, lift sheets by hand on a mould and dry them in the sun. Today the paper is used for notebooks, gift bags and stationery, and is a good example of recycling in traditional crafts.",
+   "process": [
+    "Soak and beat cotton rags into pulp",
+    "Lift sheets on a screen mould",
+    "Press out the water",
+    "Dry and smooth the sheets"
+   ],
+   "materials": [
+    "Cotton rags",
+    "Water",
+    "Natural fibres"
+   ],
+   "what_you_can_do": [
+    "Watch sheets being made",
+    "Make a sheet of paper yourself",
+    "Buy notebooks and stationery"
+   ],
+   "where": "Handmade paper units in Sanganer.",
+   "tip": "Combine with a block-printing visit in the same town.",
+   "photo_q": "Handmade paper",
+   "tags": [
+    "paper",
+    "recycling"
+   ]
+  },
+  {
+   "id": "c-jai-lac",
+   "city": "jaipur",
+   "craft": "Lac Bangles",
+   "area": "Maniharon ka Rasta, Tripolia Bazaar",
+   "lat": 26.924,
+   "lng": 75.82,
+   "gi": false,
+   "desc": "Bangles made from heated lac (a natural resin), decorated with glass stones, mirrors and colours.",
+   "story": "In Maniharon ka Rasta, families of Manihar bangle-makers heat lac over small charcoal stoves, roll it around a core and press in coloured glass, beads and mirrors. Lac bangles are worn at weddings and festivals such as Teej, and many shops will make a set to your size while you wait.",
+   "process": [
+    "Heat and soften the lac",
+    "Roll it into rods and wrap it on a metal core",
+    "Shape on a wooden mandrel",
+    "Decorate with glass, beads and colours"
+   ],
+   "materials": [
+    "Lac resin",
+    "Glass stones",
+    "Colours"
+   ],
+   "what_you_can_do": [
+    "Watch bangles made by hand",
+    "Get a set made to your size",
+    "Try shaping a bangle"
+   ],
+   "where": "Maniharon ka Rasta, off Tripolia Bazaar in the old city.",
+   "tip": "Lac softens in heat, so keep bangles out of direct sun.",
+   "photo_q": "Lac bangles",
+   "tags": [
+    "jewellery",
+    "bangles"
+   ]
+  },
+  {
+   "id": "c-jai-meenakari",
+   "city": "jaipur",
+   "craft": "Meenakari & Kundan Jewellery",
+   "area": "Johari Bazaar, Old City",
+   "lat": 26.922,
+   "lng": 75.827,
+   "gi": false,
+   "desc": "Enamelling (meenakari) and gem-setting in pure gold foil (kundan), traditions of Jaipur's jewellers.",
+   "story": "Jaipur's jewellers developed meenakari, where coloured enamel is fused into engraved metal, and kundan, where stones are set in layers of pure gold foil. A single piece passes through many specialists: designers, engravers, enamellers and setters, often in small workshops above the shops of Johari Bazaar.",
+   "process": [
+    "Design and shape the piece",
+    "Engrave hollows in the metal",
+    "Fill with enamel colours and fire",
+    "Set stones with gold foil (kundan)"
+   ],
+   "materials": [
+    "Gold or silver",
+    "Enamel colours",
+    "Gemstones"
+   ],
+   "what_you_can_do": [
+    "Visit a workshop with a reputable jeweller",
+    "Learn how to identify real enamel work"
+   ],
+   "where": "Johari Bazaar and the lanes behind it.",
+   "tip": "Buy only with a proper bill and certificate for gold or stones.",
+   "photo_q": "Meenakari",
+   "tags": [
+    "jewellery",
+    "enamel"
+   ]
+  },
+  {
+   "id": "c-jai-kathputli",
+   "city": "jaipur",
+   "craft": "Kathputli String Puppets",
+   "area": "Puppeteer families; shows at cultural centres",
+   "lat": 26.895,
+   "lng": 75.81,
+   "gi": true,
+   "desc": "Traditional wooden string puppets and the storytelling performed by hereditary puppeteer families.",
+   "story": "Kathputli puppetry is performed by the Bhat community, who carve the wooden heads, sew the costumes and perform folk tales of heroes such as Amar Singh Rathore, with music and voice effects. Kathputlis of Rajasthan have a Geographical Indication tag. Performances help keep the families' traditional livelihood alive.",
+   "process": [
+    "Carve and paint the wooden head",
+    "Stitch the costume",
+    "Attach strings to the head and hands",
+    "Perform with music and song"
+   ],
+   "materials": [
+    "Mango or other wood",
+    "Fabric",
+    "Strings"
+   ],
+   "what_you_can_do": [
+    "Watch a puppet show",
+    "Buy puppets directly from the puppeteers",
+    "Learn a few basic moves"
+   ],
+   "where": "Shows at Jawahar Kala Kendra, Chokhi Dhani and folk festivals.",
+   "tip": "Tip the performers directly after a show.",
+   "photo_q": "Kathputli",
+   "tags": [
+    "puppetry",
+    "performance",
+    "GI"
+   ]
+  },
+  {
+   "id": "c-jod-bandhej",
+   "city": "jodhpur",
+   "craft": "Bandhej & Leheriya Tie-Dye",
+   "area": "Sardar Market area",
+   "lat": 26.2935,
+   "lng": 73.0245,
+   "gi": false,
+   "desc": "Tie-dye (bandhej) dotted patterns and wave-pattern (leheriya) textiles, usually in vivid festive colours.",
+   "story": "In bandhej, tiny points of cloth are pinched and tied with thread before dyeing, so each knot leaves a dot. Leheriya cloth is rolled diagonally and tied to make waves. Women in Jodhpur's households and workshops do much of the tying, and a single sari can have thousands of knots.",
+   "process": [
+    "Mark the design on cloth",
+    "Pinch and tie thousands of tiny knots",
+    "Dye, starting with the lightest colour",
+    "Untie the knots to reveal the pattern"
+   ],
+   "materials": [
+    "Cotton, silk or georgette",
+    "Thread",
+    "Dyes"
+   ],
+   "what_you_can_do": [
+    "Watch knot tying",
+    "Try a small tie-dye piece",
+    "Buy directly from family workshops"
+   ],
+   "where": "Shops and workshops around the Clock Tower and Sardar Market.",
+   "tip": "Real bandhej often comes with the knots still tied; the dots are slightly irregular.",
+   "photo_q": "Bandhani",
+   "tags": [
+    "textiles",
+    "tie-dye"
+   ]
+  },
+  {
+   "id": "c-jod-dhurrie",
+   "city": "jodhpur",
+   "craft": "Salawas Dhurrie Weaving",
+   "area": "Salawas village (about 20 km)",
+   "lat": 26.148,
+   "lng": 73.073,
+   "gi": false,
+   "desc": "Flat-woven cotton and wool rugs (dhurries) made on pit and frame looms in the village of Salawas.",
+   "story": "Weaving families in Salawas make dhurries in geometric and striped designs, often using recycled cotton and camel or goat wool. A medium dhurrie can take weeks on the loom. Many weavers work with cooperatives so that more of the price reaches the family.",
+   "process": [
+    "Spin and dye the yarn",
+    "Set up the warp on the loom",
+    "Weave the pattern by hand",
+    "Finish and wash the dhurrie"
+   ],
+   "materials": [
+    "Cotton",
+    "Wool",
+    "Natural and synthetic dyes"
+   ],
+   "what_you_can_do": [
+    "Watch weavers at the loom",
+    "Order a dhurrie in your own colours",
+    "Buy directly from the weaving family"
+   ],
+   "where": "Weaving households in Salawas, often visited with Bishnoi village tours.",
+   "tip": "Ask how long the piece took and who wove it; fair prices reflect weeks of work.",
+   "photo_q": "Dhurrie",
+   "tags": [
+    "weaving",
+    "rugs"
+   ]
+  },
+  {
+   "id": "c-jod-mojari",
+   "city": "jodhpur",
+   "craft": "Jodhpuri Mojari Footwear",
+   "area": "Clock Tower and old city",
+   "lat": 26.2928,
+   "lng": 73.0238,
+   "gi": false,
+   "desc": "Hand-stitched leather slip-on shoes, often embroidered or decorated, made by local leatherworkers.",
+   "story": "Mojaris are made by cobbler families who cut, stitch and embroider leather by hand, with soles traditionally stitched rather than glued. Designs range from plain leather for daily wear to embroidered pairs for weddings.",
+   "process": [
+    "Cut and soak the leather",
+    "Stitch the upper by hand",
+    "Attach and stitch the sole",
+    "Embroider or decorate"
+   ],
+   "materials": [
+    "Leather",
+    "Cotton thread",
+    "Embroidery yarn"
+   ],
+   "what_you_can_do": [
+    "Watch a mojari being stitched",
+    "Get a pair fitted"
+   ],
+   "where": "Shops around the Clock Tower and in Jodhpur's old city.",
+   "tip": "New mojaris are stiff; they soften after a few days of wear.",
+   "photo_q": "Mojari",
+   "tags": [
+    "leather",
+    "footwear"
+   ]
+  },
+  {
+   "id": "c-jod-pottery",
+   "city": "jodhpur",
+   "craft": "Village Pottery of the Kumhars",
+   "area": "Villages around Guda Bishnoi",
+   "lat": 26.195,
+   "lng": 73.1,
+   "gi": false,
+   "desc": "Wheel-thrown water pots, kulhads and lamps made by Kumhar potter families in the villages near Jodhpur.",
+   "story": "Kumhar families shape local clay on hand-turned or electric wheels to make matkas (water pots that keep water cool), kulhads, diyas and toys, and fire them in open kilns. Village tours often include a stop where visitors can try the wheel.",
+   "process": [
+    "Prepare and knead the clay",
+    "Throw the pot on the wheel",
+    "Beat into shape and dry",
+    "Fire in an open kiln"
+   ],
+   "materials": [
+    "Local clay",
+    "Water",
+    "Firewood or dung cakes"
+   ],
+   "what_you_can_do": [
+    "Try the potter's wheel",
+    "Buy a matka or kulhads directly"
+   ],
+   "where": "Potters' households in villages on Bishnoi village tours.",
+   "tip": "A matka is a great low-cost souvenir if you can carry it; kulhads are easier.",
+   "photo_q": "Kumhar pottery",
+   "tags": [
+    "pottery",
+    "village"
+   ]
+  },
+  {
+   "id": "c-udr-miniature",
+   "city": "udaipur",
+   "craft": "Mewar Miniature Painting",
+   "area": "Around Jagdish Temple and Hathi Pol",
+   "lat": 24.58,
+   "lng": 73.685,
+   "gi": false,
+   "desc": "Fine miniature paintings of court life, Krishna legends and festivals, in the Mewar style.",
+   "story": "The Mewar school of miniature painting grew at the Udaipur court from the 17th century. Painters use very fine brushes (some made with squirrel hair) and colours traditionally made from minerals and plants, sometimes on old paper or silk. Studios in the old city train young painters today.",
+   "process": [
+    "Sketch the design",
+    "Prepare mineral and natural colours",
+    "Paint layer by layer with very fine brushes",
+    "Burnish and add details such as gold"
+   ],
+   "materials": [
+    "Paper or silk",
+    "Mineral colours",
+    "Fine brushes",
+    "Gold"
+   ],
+   "what_you_can_do": [
+    "Watch a painter at work",
+    "Take a short painting lesson",
+    "Buy directly from the studio"
+   ],
+   "where": "Studios around Jagdish Temple and Hathi Pol bazaar.",
+   "tip": "Ask to see work under a magnifier; hand-painted detail is very fine and slightly uneven.",
+   "photo_q": "Mewar painting",
+   "tags": [
+    "painting",
+    "art"
+   ]
+  },
+  {
+   "id": "c-udr-molela",
+   "city": "udaipur",
+   "craft": "Molela Terracotta",
+   "area": "Molela village (near Nathdwara, about 50 km)",
+   "lat": 24.98,
+   "lng": 73.8,
+   "gi": true,
+   "desc": "Hand-moulded terracotta plaques of deities and folk heroes, made by potter families of Molela.",
+   "story": "Kumhar families in Molela make terracotta plaques of local deities such as Dev Narayan, which villagers from Rajasthan and Gujarat buy for their shrines. The clay is mixed with donkey dung and rice husk, shaped by hand in relief, fired and painted. Molela clay work has a Geographical Indication tag.",
+   "process": [
+    "Mix local clay with dung and husk",
+    "Shape the plaque in relief by hand",
+    "Dry and fire in a kiln",
+    "Paint with bright colours"
+   ],
+   "materials": [
+    "Local clay",
+    "Rice husk",
+    "Natural colours"
+   ],
+   "what_you_can_do": [
+    "Watch a plaque being shaped",
+    "Buy plaques directly from the potters"
+   ],
+   "where": "Potters' workshops in Molela village; often combined with Nathdwara.",
+   "tip": "Plaques are fragile; ask the family to pack them well.",
+   "photo_q": "Molela",
+   "tags": [
+    "terracotta",
+    "GI",
+    "folk art"
+   ]
+  },
+  {
+   "id": "c-udr-pichhwai",
+   "city": "udaipur",
+   "craft": "Nathdwara Pichhwai Painting",
+   "area": "Nathdwara (about 48 km north)",
+   "lat": 24.938,
+   "lng": 73.823,
+   "gi": false,
+   "desc": "Large cloth paintings hung behind the image of Shrinathji, showing Krishna, cows, lotuses and festivals.",
+   "story": "Pichhwai (literally 'at the back') paintings are made in Nathdwara for the Shrinathji temple, with designs that change with the seasons and festivals. Painters in the Chitron ki Gali (painters' lane) work on cloth with natural colours and gold, in a tradition several centuries old.",
+   "process": [
+    "Prepare and starch the cloth",
+    "Sketch the composition",
+    "Fill in natural colours",
+    "Add gold and fine details"
+   ],
+   "materials": [
+    "Cotton cloth",
+    "Natural pigments",
+    "Gold"
+   ],
+   "what_you_can_do": [
+    "Visit painters' studios",
+    "Buy smaller paintings directly from artists"
+   ],
+   "where": "Painters' lane in Nathdwara.",
+   "tip": "Combine with Molela and Eklingji on a day trip north of Udaipur.",
+   "photo_q": "Pichwai",
+   "tags": [
+    "painting",
+    "devotional art"
+   ]
+  },
+  {
+   "id": "c-udr-koftgari",
+   "city": "udaipur",
+   "craft": "Koftgari Metal Inlay",
+   "area": "Old City workshops",
+   "lat": 24.583,
+   "lng": 73.687,
+   "gi": false,
+   "desc": "Gold and silver wire inlaid into steel, a craft once used to decorate swords and shields.",
+   "story": "Koftgari artisans scratch fine lines into steel or iron and hammer gold or silver wire into them to create floral and geometric designs. Once used for royal weapons, it is now used for boxes, plates and decorative pieces.",
+   "process": [
+    "Engrave fine lines in the steel",
+    "Hammer in gold or silver wire",
+    "Heat and burnish",
+    "Polish the finished piece"
+   ],
+   "materials": [
+    "Steel",
+    "Gold wire",
+    "Silver wire"
+   ],
+   "what_you_can_do": [
+    "Watch an inlay demonstration",
+    "Buy small boxes or plates from the maker"
+   ],
+   "where": "A few workshops in the old city.",
+   "tip": "It is a rare craft; buying directly helps the few remaining families.",
+   "photo_q": "Koftgari",
+   "tags": [
+    "metalwork",
+    "rare craft"
+   ]
+  },
+  {
+   "id": "c-jsm-embroidery",
+   "city": "jaisalmer",
+   "craft": "Mirror-work & Patchwork Embroidery",
+   "area": "Desert villages and women's cooperatives",
+   "lat": 26.911,
+   "lng": 70.915,
+   "gi": false,
+   "desc": "Colourful desert textiles with mirror work, appliqué and patchwork, often made by women's cooperatives.",
+   "story": "Women in the desert communities around Jaisalmer stitch quilts (rallis), bags and garments with small mirrors, appliqué and dense embroidery, often using recycled fabric. Patterns and colours identify communities, and the work is passed down from mothers to daughters. Cooperatives help women earn an independent income.",
+   "process": [
+    "Cut and arrange fabric pieces",
+    "Stitch the patchwork or appliqué",
+    "Fix mirrors with embroidery stitches",
+    "Add borders and finishing"
+   ],
+   "materials": [
+    "Cotton fabric",
+    "Small mirrors",
+    "Embroidery threads"
+   ],
+   "what_you_can_do": [
+    "Visit a women's cooperative",
+    "Buy directly and learn who made your piece"
+   ],
+   "where": "Shops inside the fort and cooperatives in nearby villages.",
+   "tip": "Ask for pieces with the maker's name or cooperative label.",
+   "photo_q": "Shisha embroidery",
+   "tags": [
+    "textiles",
+    "embroidery",
+    "women"
+   ]
+  },
+  {
+   "id": "c-jsm-stone",
+   "city": "jaisalmer",
+   "craft": "Yellow Sandstone Carving",
+   "area": "Workshops near the fort",
+   "lat": 26.91,
+   "lng": 70.905,
+   "gi": false,
+   "desc": "Fine jaali (lattice) screens, jharokhas and decorative pieces carved from Jaisalmer's golden sandstone.",
+   "story": "The same stone carvers' craft that produced Jaisalmer's havelis continues today. Carvers, many from the Silawat community, cut jaali screens and brackets by hand with chisels, for restoration work and new buildings, as well as small items for visitors.",
+   "process": [
+    "Select and cut the stone",
+    "Draw the pattern",
+    "Chisel and drill the jaali by hand",
+    "Smooth and finish"
+   ],
+   "materials": [
+    "Jaisalmer yellow sandstone",
+    "Chisels and drills"
+   ],
+   "what_you_can_do": [
+    "Watch carvers at work",
+    "Buy small carved pieces"
+   ],
+   "where": "Workshops on the roads around the fort.",
+   "tip": "Small coasters and boxes are easy to carry and still hand-carved.",
+   "photo_q": "Jaisalmer stone carving",
+   "tags": [
+    "stone",
+    "carving",
+    "architecture"
+   ]
+  },
+  {
+   "id": "c-jsm-pokaran",
+   "city": "jaisalmer",
+   "craft": "Pokaran Pottery",
+   "area": "Pokaran (about 110 km east)",
+   "lat": 26.92,
+   "lng": 71.92,
+   "gi": true,
+   "desc": "Terracotta pottery in the red-brown colour of Pokaran's clay, decorated with white geometric patterns.",
+   "story": "Potters in Pokaran use the local red clay to make water pots, lamps and decorative ware, decorated with geometric patterns. Pokaran pottery has a Geographical Indication tag and is a stop on the road between Jodhpur and Jaisalmer.",
+   "process": [
+    "Prepare the local clay",
+    "Throw on the wheel",
+    "Decorate with geometric patterns",
+    "Fire in a kiln"
+   ],
+   "materials": [
+    "Pokaran clay",
+    "Natural colours"
+   ],
+   "what_you_can_do": [
+    "Stop at a potter's workshop on the highway",
+    "Buy directly from the potter"
+   ],
+   "where": "Potters' colony in Pokaran, on the Jodhpur–Jaisalmer road.",
+   "tip": "Plan it as a stop when travelling between Jodhpur and Jaisalmer.",
+   "photo_q": "Pokhran",
+   "tags": [
+    "pottery",
+    "GI"
+   ]
+  },
+  {
+   "id": "c-jsm-folk-music",
+   "city": "jaisalmer",
+   "craft": "Manganiyar & Langa Folk Music",
+   "area": "Desert villages; performances in the city and dunes",
+   "lat": 26.915,
+   "lng": 70.907,
+   "gi": false,
+   "desc": "Hereditary musician communities who sing folk songs and play the kamaicha, sarangi, dholak and khartal.",
+   "story": "The Manganiyar and Langa communities have been musicians for patron families for generations, singing ballads, wedding songs and Sufi poetry. Instruments such as the kamaicha (a bowed string instrument) are often made by the musicians themselves. Many musicians from these communities now perform internationally.",
+   "process": [
+    "Learn songs orally within the family",
+    "Make and tune instruments",
+    "Perform at weddings, festivals and gatherings"
+   ],
+   "materials": [
+    "Kamaicha",
+    "Sarangi",
+    "Khartal",
+    "Dholak"
+   ],
+   "what_you_can_do": [
+    "Attend a performance",
+    "Pay musicians directly",
+    "Learn about the instruments"
+   ],
+   "where": "Evening performances in the city, at desert camps and at the Desert Festival in February.",
+   "tip": "Ask your camp who the musicians are, and tip them directly.",
+   "photo_q": "Manganiyar",
+   "tags": [
+    "music",
+    "performance",
+    "intangible heritage"
+   ]
+  },
+  {
+   "id": "c-bdi-miniature",
+   "city": "bundi",
+   "craft": "Bundi Miniature Painting",
+   "area": "Old town studios",
+   "lat": 25.442,
+   "lng": 75.644,
+   "gi": false,
+   "desc": "Fine miniature painting known for lush greens, monsoon skies, hunts and royal processions.",
+   "story": "The Bundi school flourished from the 17th century and is known for its rich greens, dramatic monsoon clouds and Krishna scenes, seen at their best in the Chitrashala murals. A few painters in the old town still work in this style.",
+   "process": [
+    "Sketch on paper",
+    "Prepare natural colours",
+    "Paint in layers with fine brushes",
+    "Add details and borders"
+   ],
+   "materials": [
+    "Paper",
+    "Natural colours",
+    "Fine brushes"
+   ],
+   "what_you_can_do": [
+    "Watch a painter at work",
+    "Buy directly from the artist"
+   ],
+   "where": "Small studios near the palace road in the old town.",
+   "tip": "See the Chitrashala first to understand the style.",
+   "photo_q": "Bundi painting",
+   "tags": [
+    "painting",
+    "art"
+   ]
+  },
+  {
+   "id": "c-bdi-kota-doria",
+   "city": "bundi",
+   "craft": "Kota Doria Weaving",
+   "area": "Kaithoon (Kota district, about 60 km)",
+   "lat": 25.0,
+   "lng": 75.95,
+   "gi": true,
+   "desc": "Light, airy saris and fabrics woven in a small checked pattern (khat) from cotton and silk.",
+   "story": "Kota Doria is woven on pit looms by weavers in Kaithoon and nearby villages. The square checks, called khats, come from combining cotton and silk threads, making the fabric very light and transparent. Kota Doria has a Geographical Indication tag.",
+   "process": [
+    "Prepare cotton and silk yarn",
+    "Set up the warp in the khat pattern",
+    "Weave on the pit loom",
+    "Add zari or prints if required"
+   ],
+   "materials": [
+    "Cotton",
+    "Silk",
+    "Zari"
+   ],
+   "what_you_can_do": [
+    "Watch weavers at the loom",
+    "Buy saris and dupattas from the weavers"
+   ],
+   "where": "Weavers' homes in Kaithoon, a short drive from Kota.",
+   "tip": "Look for the GI logo or buy directly from weavers to avoid powerloom copies.",
+   "photo_q": "Kota Doria",
+   "tags": [
+    "weaving",
+    "textiles",
+    "GI"
+   ]
+  },
+  {
+   "id": "c-shk-fresco",
+   "city": "shekhawati",
+   "craft": "Shekhawati Fresco Painting",
+   "area": "Nawalgarh and Mandawa",
+   "lat": 27.853,
+   "lng": 75.27,
+   "gi": false,
+   "desc": "Wall paintings made on lime plaster, now practised mainly through restoration and training.",
+   "story": "Shekhawati's havelis were painted by local painters (chiteras) on lime plaster, often while it was still wet so the colours bonded with the wall. Today a small number of artists restore these frescoes and teach the technique, supported by museums and heritage projects.",
+   "process": [
+    "Prepare lime plaster",
+    "Draw the outline",
+    "Apply natural colours on the plaster",
+    "Burnish to a shine"
+   ],
+   "materials": [
+    "Lime plaster",
+    "Natural pigments"
+   ],
+   "what_you_can_do": [
+    "See restoration work at a museum haveli",
+    "Take a short fresco class where offered"
+   ],
+   "where": "Podar Haveli Museum (Nawalgarh) and Le Prince Haveli (Fatehpur).",
+   "tip": "Never touch the frescoes; oils from hands damage them.",
+   "photo_q": "Shekhawati fresco",
+   "tags": [
+    "painting",
+    "restoration"
+   ]
+  },
+  {
+   "id": "c-shk-woodwork",
+   "city": "shekhawati",
+   "craft": "Carved Wooden Doors & Furniture",
+   "area": "Workshops in Shekhawati towns",
+   "lat": 28.05,
+   "lng": 75.145,
+   "gi": false,
+   "desc": "Heavy carved wooden doors, windows and chests, in the style of the region's haveli woodwork.",
+   "story": "Shekhawati havelis are known for massive carved wooden doors, often with brass fittings. Local carpenters continue to carve doors, chests and furniture, and also restore old haveli woodwork.",
+   "process": [
+    "Season the wood",
+    "Draw the carving design",
+    "Carve by hand",
+    "Fit brass work and finish"
+   ],
+   "materials": [
+    "Sheesham or mango wood",
+    "Brass fittings"
+   ],
+   "what_you_can_do": [
+    "Visit a carpentry workshop",
+    "Order small carved pieces"
+   ],
+   "where": "Workshops in Mandawa and Nawalgarh.",
+   "tip": "Ask how the wood was sourced; reclaimed wood is common and eco-friendly.",
+   "photo_q": "Haveli door",
+   "tags": [
+    "wood",
+    "carving"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "e-jai-jlf",
+   "city": "jaipur",
+   "name": "Jaipur Literature Festival",
+   "kind": "festival",
+   "months": [
+    1
+   ],
+   "when": "Late January (5 days)",
+   "where": "Jaipur",
+   "lat": 26.9124,
+   "lng": 75.7873,
+   "desc": "One of the world's largest free literary festivals, with authors, music evenings and a crafts bazaar.",
+   "photo_q": "Jaipur Literature Festival"
+  },
+  {
+   "id": "e-jai-kites",
+   "city": "jaipur",
+   "name": "Makar Sankranti Kite Flying",
+   "kind": "festival",
+   "months": [
+    1
+   ],
+   "when": "14 January",
+   "where": "Rooftops across the old city",
+   "lat": 26.9239,
+   "lng": 75.8267,
+   "desc": "The whole city takes to its rooftops to fly kites; the kite market around Haldiyon ka Rasta is busy for days before.",
+   "photo_q": "Makar Sankranti kite"
+  },
+  {
+   "id": "e-jai-teej",
+   "city": "jaipur",
+   "name": "Teej",
+   "kind": "festival",
+   "months": [
+    7,
+    8
+   ],
+   "when": "July or August (monsoon; date follows the lunar calendar)",
+   "where": "Old city procession from City Palace",
+   "lat": 26.9258,
+   "lng": 75.8237,
+   "desc": "A monsoon festival celebrated by women with swings, songs, mehendi, leheriya saris and a royal procession of the goddess Teej Mata.",
+   "photo_q": "Teej festival"
+  },
+  {
+   "id": "e-jai-gangaur",
+   "city": "jaipur",
+   "name": "Gangaur",
+   "kind": "festival",
+   "months": [
+    3,
+    4
+   ],
+   "when": "March or April (18 days after Holi)",
+   "where": "City Palace to Talkatora",
+   "lat": 26.9258,
+   "lng": 75.8237,
+   "desc": "A festival honouring Gauri (Parvati), with women in festive dress and a traditional procession through the old city.",
+   "photo_q": "Gangaur"
+  },
+  {
+   "id": "e-jod-marwar",
+   "city": "jodhpur",
+   "name": "Marwar Festival",
+   "kind": "festival",
+   "months": [
+    10
+   ],
+   "when": "October (around Sharad Purnima)",
+   "where": "Mehrangarh, Umaid Bhawan and Mandore",
+   "lat": 26.298,
+   "lng": 73.0185,
+   "desc": "Two days of Marwari folk music and dance remembering the region's heroes, organised by Rajasthan Tourism.",
+   "photo_q": "Marwar Festival"
+  },
+  {
+   "id": "e-jod-riff",
+   "city": "jodhpur",
+   "name": "Rajasthan International Folk Festival (RIFF)",
+   "kind": "music",
+   "months": [
+    10
+   ],
+   "when": "October (around Sharad Purnima)",
+   "where": "Mehrangarh Fort",
+   "lat": 26.298,
+   "lng": 73.0185,
+   "desc": "Folk and roots musicians from Rajasthan and around the world perform inside Mehrangarh, including dawn concerts.",
+   "photo_q": "Rajasthan International Folk Festival"
+  },
+  {
+   "id": "e-udr-mewar",
+   "city": "udaipur",
+   "name": "Mewar Festival",
+   "kind": "festival",
+   "months": [
+    3,
+    4
+   ],
+   "when": "March or April (with Gangaur)",
+   "where": "Gangaur Ghat, Lake Pichola",
+   "lat": 24.579,
+   "lng": 73.682,
+   "desc": "Udaipur's spring festival with processions of decorated Gangaur idols to Lake Pichola, folk performances and fireworks.",
+   "photo_q": "Mewar Festival"
+  },
+  {
+   "id": "e-udr-shilpgram",
+   "city": "udaipur",
+   "name": "Shilpgram Utsav",
+   "kind": "fair",
+   "months": [
+    12
+   ],
+   "when": "Late December (about 10 days)",
+   "where": "Shilpgram",
+   "lat": 24.611,
+   "lng": 73.645,
+   "desc": "A large crafts fair where artisans from across India sell directly, with folk performances every evening.",
+   "photo_q": "Shilpgram"
+  },
+  {
+   "id": "e-jsm-desert",
+   "city": "jaisalmer",
+   "name": "Jaisalmer Desert Festival",
+   "kind": "festival",
+   "months": [
+    1,
+    2
+   ],
+   "when": "January or February (around Magh Purnima)",
+   "where": "Shaheed Poonam Singh Stadium and Sam dunes",
+   "lat": 26.9157,
+   "lng": 70.9083,
+   "desc": "Three days of folk music, camel events, turban-tying and the 'Mr Desert' contest, ending with music on the dunes.",
+   "photo_q": "Desert Festival Jaisalmer"
+  },
+  {
+   "id": "e-bdi-utsav",
+   "city": "bundi",
+   "name": "Bundi Utsav",
+   "kind": "festival",
+   "months": [
+    11
+   ],
+   "when": "November (after Kartik Purnima)",
+   "where": "Across Bundi",
+   "lat": 25.441,
+   "lng": 75.646,
+   "desc": "A cultural festival with processions, folk dance, crafts and lamps floated on the lakes and stepwells.",
+   "photo_q": "Bundi"
+  },
+  {
+   "id": "e-bdi-kajli",
+   "city": "bundi",
+   "name": "Kajli Teej",
+   "kind": "festival",
+   "months": [
+    8
+   ],
+   "when": "August (monsoon)",
+   "where": "Nawal Sagar and the old town",
+   "lat": 25.443,
+   "lng": 75.645,
+   "desc": "Bundi's own Teej celebration with a procession of the goddess, fairs and folk music.",
+   "photo_q": "Teej festival"
+  },
+  {
+   "id": "e-shk-festival",
+   "city": "shekhawati",
+   "name": "Shekhawati Festival",
+   "kind": "festival",
+   "months": [
+    2
+   ],
+   "when": "February",
+   "where": "Nawalgarh, Jhunjhunu and nearby towns",
+   "lat": 27.851,
+   "lng": 75.272,
+   "desc": "Haveli walks, folk performances, crafts and rural sports showcasing the painted towns of Shekhawati.",
+   "photo_q": "Shekhawati"
+  }
+ ],
+ "funds": [
+  {
+   "id": "f-koftgari",
+   "craft_id": "c-udr-koftgari",
+   "city": "udaipur",
+   "goal_inr": 75000,
+   "title": "Keep Koftgari alive in Udaipur",
+   "need": "Tools, gold and silver wire, and a stipend so two young apprentices can train with a master for a year."
+  },
+  {
+   "id": "f-kathputli",
+   "craft_id": "c-jai-kathputli",
+   "city": "jaipur",
+   "goal_inr": 50000,
+   "title": "New puppets for a puppeteer family",
+   "need": "Wood, fabric and paint for a new set of puppets, plus costs for performances in schools."
+  },
+  {
+   "id": "f-fresco",
+   "craft_id": "c-shk-fresco",
+   "city": "shekhawati",
+   "goal_inr": 100000,
+   "title": "Fresco restoration training in Nawalgarh",
+   "need": "A short course teaching lime-plaster fresco technique to local youth, who can then work on haveli restoration."
+  },
+  {
+   "id": "f-kamaicha",
+   "craft_id": "c-jsm-folk-music",
+   "city": "jaisalmer",
+   "goal_inr": 60000,
+   "title": "Instruments for young Manganiyar musicians",
+   "need": "Hand-made kamaicha and dholak instruments and teacher fees for children of musician families."
+  },
+  {
+   "id": "f-bundi",
+   "craft_id": "c-bdi-miniature",
+   "city": "bundi",
+   "goal_inr": 40000,
+   "title": "Natural colours for Bundi painters",
+   "need": "Mineral pigments, brushes and paper for painters reviving the Bundi miniature style."
+  }
+ ]
+}
